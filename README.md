@@ -44,10 +44,10 @@ configs:
 
 Registered property sales, rent contracts and the project registry of the
 **Dubai Land Department (DLD)**, cleaned and aggregated by
-[Dubai Data](https://datadubai.ae) — the same numbers that are published on the portal,
+[Data Dubai](https://datadubai.ae) — the same numbers that are published on the portal,
 exported from its nightly build.
 
-- **Data through:** 2026-11-20 (DLD publishes with a lag of a few working days)
+- **Data through:** 2026-11-27 (DLD publishes with a lag of a few working days)
 - **Updated:** weekly from the portal's nightly build
 - **Methodology:** https://datadubai.ae/methodology/ — outlier trimming, minimum samples, how yields are computed
 - **Sources and row counts:** https://datadubai.ae/sources/
@@ -70,7 +70,7 @@ exported from its nightly build.
 | `data/yields_by_community.csv` | 74 | Gross rental yield per community, computed inside property-class × bedroom segments (never as the ratio of two community-wide medians). |
 | `data/areas.csv` | 97 | DLD land-registry areas: sales, medians, off-plan share. |
 | `data/developers.csv` | 354 | Developers active in the DLD project registry: projects, units, sales, medians. Company records only — no contact details. |
-| `data/projects.csv` | 723 | Registered projects: developer, status, construction completion %, completion date, units, escrow bank, and sales medians. Coordinates only where the registry has a real point. |
+| `data/projects.csv` | 724 | Registered projects: developer, status, construction completion %, completion date, units, escrow bank, and sales medians. Coordinates only where the registry has a real point. |
 
 ## Notes on the numbers
 
@@ -84,6 +84,6 @@ exported from its nightly build.
 
 Aggregates are released under **CC BY 4.0**. Please cite:
 
-> Dubai Data (datadubai.ae), Continental Club Property — based on Dubai Land Department open data, data through 2026-11-20.
+> Data Dubai (datadubai.ae), Continental Club Property — based on Dubai Land Department open data, data through 2026-11-27.
 
 Source data © Dubai Land Department, published as open data. This dataset is not an official DLD product.
