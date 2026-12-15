@@ -12,7 +12,7 @@ Dubai World Central,dubai-world-central,2022,726,1506888.0,727.09,1231055737.0
 Dubai World Central,dubai-world-central,2023,1736,2089520.0,1255.69,4522553488.0
 Dubai World Central,dubai-world-central,2024,6034,2000000.0,1538.7,15763921288.0
 Dubai World Central,dubai-world-central,2025,7952,1851000.0,1714.06,17996708713.0
-Dubai World Central,dubai-world-central,2026,11444,745000.0,1698.61,15624130583.0
+Dubai World Central,dubai-world-central,2026,11444,745000.0,1698.61,15623866583.0
 Jumeirah Village Circle,jumeirah-village-circle,2010,648,660900.0,667.0,679545524.0
 Jumeirah Village Circle,jumeirah-village-circle,2011,1020,687500.0,734.27,1091479157.0
 Jumeirah Village Circle,jumeirah-village-circle,2012,1474,776663.5,819.27,1444890103.0
@@ -80,7 +80,7 @@ Business Bay,business-bay,2022,8432,1111492.5,1759.02,12046550620.0
 Business Bay,business-bay,2023,8969,1350000.0,2113.96,15157434712.0
 Business Bay,business-bay,2024,9742,1474267.0,2217.36,18380054576.0
 Business Bay,business-bay,2025,11634,1524999.0,2445.51,22737676654.0
-Business Bay,business-bay,2026,5083,2008149.0,2243.95,17316088350.0
+Business Bay,business-bay,2026,5083,2007799.0,2243.95,17272457622.0
 Palm Deira,palm-deira,2015,21,33680000.0,,736770000.0
 Palm Deira,palm-deira,2016,10,35300000.0,,327183132.0
 Palm Deira,palm-deira,2018,2,,,66610000.0
@@ -373,7 +373,7 @@ TOWN SQUARE,town-square,2025,2746,1342888.0,1422.87,4071124636.0
 TOWN SQUARE,town-square,2026,1662,1450888.0,1474.03,2646700760.0
 DMCC Master Community,dmcc-master-community,2023,1,,,3550000.0
 DMCC Master Community,dmcc-master-community,2025,1,,,720000.0
-DMCC Master Community,dmcc-master-community,2026,1854,1675000.0,1615.92,3885694874.0
+DMCC Master Community,dmcc-master-community,2026,1854,1675000.0,1617.47,3885694874.0
 Dubai Science Park,dubai-science-park,2010,2,,,96999864.0
 Dubai Science Park,dubai-science-park,2011,1,,,26562960.0
 Dubai Science Park,dubai-science-park,2012,4,,,172798928.0
@@ -569,7 +569,7 @@ Palm Jumeirah,palm-jumeirah,2022,3320,3650000.0,2721.78,15815843459.0
 Palm Jumeirah,palm-jumeirah,2023,2487,3565000.0,2433.75,12903165645.0
 Palm Jumeirah,palm-jumeirah,2024,1798,3600000.0,2332.45,11692132646.0
 Palm Jumeirah,palm-jumeirah,2025,1692,4375000.0,2625.12,11905475830.0
-Palm Jumeirah,palm-jumeirah,2026,1013,4600000.0,2536.7,6892616439.0
+Palm Jumeirah,palm-jumeirah,2026,1013,4587500.0,2537.83,6882085439.0
 Sama Al Jadaf,sama-al-jadaf,2010,58,19534700.0,,1532269819.0
 Sama Al Jadaf,sama-al-jadaf,2011,14,23352750.0,,351127554.0
 Sama Al Jadaf,sama-al-jadaf,2012,19,18115815.0,,335488372.0
@@ -665,7 +665,7 @@ Dubai Harbour,dubai-harbour,2022,1876,3500000.0,2878.4,7516236402.0
 Dubai Harbour,dubai-harbour,2023,3423,4134888.0,4000.0,16826945605.0
 Dubai Harbour,dubai-harbour,2024,1604,4649101.0,3900.01,7516205338.0
 Dubai Harbour,dubai-harbour,2025,1625,5681976.0,3930.57,8619692347.0
-Dubai Harbour,dubai-harbour,2026,617,4276653.0,3535.65,2582244019.0
+Dubai Harbour,dubai-harbour,2026,617,4273306.0,3552.64,2571723902.0
 City Walk,city-walk,2016,862,2587500.0,1406.02,2321683254.0
 City Walk,city-walk,2017,633,2960000.0,1698.4,1836791470.0
 City Walk,city-walk,2018,179,3418000.0,1668.26,582273488.0
@@ -709,7 +709,7 @@ Mohammed Bin Rashid AL Maktoum District 11,mohammed-bin-rashid-al-maktoum-distri
 Mohammed Bin Rashid AL Maktoum District 11,mohammed-bin-rashid-al-maktoum-district-11,2023,1215,4273800.0,1652.14,8080670329.0
 Mohammed Bin Rashid AL Maktoum District 11,mohammed-bin-rashid-al-maktoum-district-11,2024,639,3479777.0,1493.94,3161040806.0
 Mohammed Bin Rashid AL Maktoum District 11,mohammed-bin-rashid-al-maktoum-district-11,2025,848,2505777.0,1762.41,3725162742.0
-Mohammed Bin Rashid AL Maktoum District 11,mohammed-bin-rashid-al-maktoum-district-11,2026,551,3376613.0,1847.37,2720185816.0
+Mohammed Bin Rashid AL Maktoum District 11,mohammed-bin-rashid-al-maktoum-district-11,2026,551,3376613.0,1848.77,2720185816.0
 Mina Rashid,mina-rashid,2019,10,1816388.0,1476.27,18566880.0
 Mina Rashid,mina-rashid,2020,5,1616888.0,1404.72,8906556.0
 Mina Rashid,mina-rashid,2021,2,,,1982776.0
@@ -745,7 +745,7 @@ Dubai Water Canal,dubai-water-canal,2022,1231,2894800.0,2090.47,3869413960.0
 Dubai Water Canal,dubai-water-canal,2023,388,3573800.0,2509.48,1319823206.0
 Dubai Water Canal,dubai-water-canal,2024,405,3605000.0,2340.51,1346658715.0
 Dubai Water Canal,dubai-water-canal,2025,1062,3333333.0,3089.08,3988483849.0
-Dubai Water Canal,dubai-water-canal,2026,469,2900000.0,3070.9,1475272385.0
+Dubai Water Canal,dubai-water-canal,2026,469,2900000.0,3072.68,1475272385.0
 Jaddaf Waterfront,jaddaf-waterfront,2010,7,2599000.0,1844.72,130939054.0
 Jaddaf Waterfront,jaddaf-waterfront,2011,54,2086330.0,1477.19,157610815.0
 Jaddaf Waterfront,jaddaf-waterfront,2012,111,3574500.0,1548.48,363682537.0
@@ -1106,7 +1106,7 @@ Bluewaters Island,bluewaters-island,2022,197,5100000.0,2958.07,817448813.0
 Bluewaters Island,bluewaters-island,2023,158,6300000.0,3575.94,599527027.0
 Bluewaters Island,bluewaters-island,2024,122,6100000.0,3436.96,290870000.0
 Bluewaters Island,bluewaters-island,2025,104,6650000.0,3788.48,194930718.0
-Bluewaters Island,bluewaters-island,2026,67,6115000.0,3737.79,192085484.0
+Bluewaters Island,bluewaters-island,2026,67,6115000.0,3648.25,192085484.0
 Arabian Ranches II,arabian-ranches-ii,2012,1,,,0.0
 Arabian Ranches II,arabian-ranches-ii,2013,30,3862388.0,,112280251.0
 Arabian Ranches II,arabian-ranches-ii,2014,770,4130388.0,,3398057730.0
@@ -1130,7 +1130,7 @@ Arabian Ranches II,arabian-ranches-ii,2026,79,6100000.0,1738.61,503376894.0
 Dubai International Financial Center,dubai-international-financial-center,2013,1,,,0.0
 Dubai International Financial Center,dubai-international-financial-center,2023,1,,,0.0
 Dubai International Financial Center,dubai-international-financial-center,2025,129,6666900.0,4380.34,744976750.0
-Dubai International Financial Center,dubai-international-financial-center,2026,58,4773750.0,3716.51,243192710.0
+Dubai International Financial Center,dubai-international-financial-center,2026,58,4773750.0,3721.1,243192710.0
 Garden View,garden-view,2026,55,645535.0,,35504425.0
 JABAL ALI INDUSTRIAL DEVELOPMENT,jabal-ali-industrial-development,2010,5,7733000.0,,159466000.0
 JABAL ALI INDUSTRIAL DEVELOPMENT,jabal-ali-industrial-development,2012,3,,,30700000.0

@@ -1,20 +1,20 @@
 name,slug,url,n,quality,price_median,psf_median,psf_yoy,n_yoy,offplan_share
-Madinat Al Mataar,madinat-al-mataar,https://datadubai.ae/areas/madinat-al-mataar/,16115,ok,1015388.0,1652.28,4.1,62.1,91.0
+Madinat Al Mataar,madinat-al-mataar,https://datadubai.ae/areas/madinat-al-mataar/,16115,ok,1015606.5,1652.28,4.1,62.1,91.0
 Al Barsha South Fourth,al-barsha-south-fourth,https://datadubai.ae/communities/jumeirah-village-circle/,11069,ok,1048117.0,1476.16,1.4,-41.3,58.2
 Wadi Al Safa 3,wadi-al-safa-3,https://datadubai.ae/areas/wadi-al-safa-3/,8256,ok,924216.0,1500.01,4.0,46.9,81.3
 Wadi Al Safa 5,wadi-al-safa-5,https://datadubai.ae/areas/wadi-al-safa-5/,7983,ok,1025000.0,1464.15,4.8,-32.5,82.4
 Jabal Ali First,jabal-ali-first,https://datadubai.ae/areas/jabal-ali-first/,7239,ok,1450000.0,1525.1,9.7,-2.3,63.8
-Business Bay,business-bay,https://datadubai.ae/areas/business-bay/,7089,ok,2180200.0,2400.93,-2.6,-47.0,50.8
-Palm Deira,palm-deira,https://datadubai.ae/communities/palm-deira/,4662,ok,2956510.5,2789.81,16.9,12.3,91.5
+Business Bay,business-bay,https://datadubai.ae/areas/business-bay/,7089,ok,2180000.0,2401.49,-2.6,-47.0,50.8
+Palm Deira,palm-deira,https://datadubai.ae/communities/palm-deira/,4662,ok,2956510.5,2789.63,16.9,12.3,91.5
 Al Yelayiss 1,al-yelayiss-1,https://datadubai.ae/areas/al-yelayiss-1/,4394,ok,2904000.0,1821.93,59.2,-34.0,85.2
 Jabal Ali Industrial Second,jabal-ali-industrial-second,https://datadubai.ae/communities/down-town-jabal-ali/,4029,ok,779071.0,1669.32,26.8,416.5,96.1
 Al Hebiah Fifth,al-hebiah-fifth,https://datadubai.ae/areas/al-hebiah-fifth/,3999,ok,1306000.0,1731.22,9.1,28.4,66.5
 Wadi Al Safa 4,wadi-al-safa-4,https://datadubai.ae/areas/wadi-al-safa-4/,3884,ok,807000.0,1716.56,-10.6,56.5,97.9
 Me'Aisem First,meaisem-first,https://datadubai.ae/areas/meaisem-first/,3658,ok,1067197.5,1356.08,1.9,-37.9,60.3
 Al Barshaa South Third,al-barshaa-south-third,https://datadubai.ae/communities/arjan/,3583,ok,949000.0,1580.93,13.0,-3.4,63.0
-Marsa Dubai,marsa-dubai,https://datadubai.ae/areas/marsa-dubai/,3582,ok,2500000.0,2131.22,-16.7,-55.2,19.1
+Marsa Dubai,marsa-dubai,https://datadubai.ae/areas/marsa-dubai/,3582,ok,2500000.0,2133.32,-16.7,-55.2,19.1
 Al Khairan First,al-khairan-first,https://datadubai.ae/communities/dubai-creek-harbour/,3570,ok,2700000.0,2554.34,4.8,-9.3,66.4
-Al Thanyah Fifth,al-thanyah-fifth,https://datadubai.ae/areas/al-thanyah-fifth/,3490,ok,2110000.0,2228.83,3.2,-34.8,47.2
+Al Thanyah Fifth,al-thanyah-fifth,https://datadubai.ae/areas/al-thanyah-fifth/,3490,ok,2110000.0,2228.84,3.2,-34.8,47.2
 Al Hebiah First,al-hebiah-first,https://datadubai.ae/communities/motor-city/,3409,ok,1100000.0,1699.78,-11.0,-43.1,82.2
 Al Barsha South Fifth,al-barsha-south-fifth,https://datadubai.ae/communities/jumeirah-village-triangle/,3357,ok,1141788.0,1658.89,7.5,-33.4,80.3
 Al Hebiah Fourth,al-hebiah-fourth,https://datadubai.ae/areas/al-hebiah-fourth/,3310,ok,1069917.5,1322.7,7.0,-15.8,55.1
@@ -24,7 +24,7 @@ Al Merkadh,al-merkadh,https://datadubai.ae/areas/al-merkadh/,2813,ok,1468054.5,2
 Dubai Investment Park Second,dubai-investment-park-second,https://datadubai.ae/areas/dubai-investment-park-second/,2740,ok,3370888.0,1621.32,9.9,-55.7,85.1
 Hadaeq Sheikh Mohammed Bin Rashid,hadaeq-sheikh-mohammed-bin-rashid,https://datadubai.ae/areas/hadaeq-sheikh-mohammed-bin-rashid/,2730,ok,2600000.0,2361.55,-1.5,-45.7,42.2
 Al Jadaf,al-jadaf,https://datadubai.ae/areas/al-jadaf/,2701,ok,1353750.0,1997.21,9.2,-9.3,76.0
-Burj Khalifa,burj-khalifa,https://datadubai.ae/communities/downtown-dubai/,2459,ok,2920000.0,2727.77,-1.9,-49.0,25.0
+Burj Khalifa,burj-khalifa,https://datadubai.ae/communities/downtown-dubai/,2459,ok,2920000.0,2727.83,-1.9,-49.0,25.0
 Dubai Investment Park First,dubai-investment-park-first,https://datadubai.ae/communities/dubai-investment-park-first/,2459,ok,1173060.0,1205.85,19.1,408.1,89.7
 Al Warsan First,al-warsan-first,https://datadubai.ae/areas/al-warsan-first/,2190,ok,530000.0,751.77,19.4,-4.8,35.0
 Bukadra,bukadra,https://datadubai.ae/areas/bukadra/,2142,ok,2136869.0,2499.99,2.7,-55.1,99.3
@@ -38,14 +38,14 @@ Wadi Al Safa 2,wadi-al-safa-2,https://datadubai.ae/areas/wadi-al-safa-2/,1563,ok
 Al Hebiah Second,al-hebiah-second,https://datadubai.ae/communities/dubai-studio-city/,1456,ok,687000.0,1503.8,6.1,-17.7,72.3
 Al Satwa,al-satwa,https://datadubai.ae/communities/jumeirah-garden-city/,1373,ok,1491876.0,2269.51,5.9,1.3,90.5
 Madinat Hind 4,madinat-hind-4,https://datadubai.ae/communities/damac-hills-2/,1346,ok,1650000.0,1140.8,-2.4,-61.9,4.5
-Al Wasl,al-wasl,https://datadubai.ae/areas/al-wasl/,1307,ok,3300000.0,3156.58,2.0,-36.8,70.8
+Al Wasl,al-wasl,https://datadubai.ae/areas/al-wasl/,1307,ok,3300000.0,3156.75,2.0,-36.8,70.8
 Palm Jumeirah,palm-jumeirah,https://datadubai.ae/communities/palm-jumeirah/,1163,ok,4550000.0,2564.95,-2.6,-31.9,27.7
 Al Yelayiss 5,al-yelayiss-5,https://datadubai.ae/areas/al-yelayiss-5/,958,ok,7887929.0,,,,0.0
-Saih Shuaib 2,saih-shuaib-2,https://datadubai.ae/areas/saih-shuaib-2/,896,ok,687430.0,1440.02,0.9,-13.7,88.4
-Al Rowaiyah First,al-rowaiyah-first,https://datadubai.ae/areas/al-rowaiyah-first/,802,ok,3652800.0,2683.33,,80100.0,32.5
+Saih Shuaib 2,saih-shuaib-2,https://datadubai.ae/areas/saih-shuaib-2/,896,ok,687360.0,1440.02,0.9,-13.7,88.4
+Al Rowaiyah First,al-rowaiyah-first,https://datadubai.ae/areas/al-rowaiyah-first/,802,ok,3652800.0,2688.61,,80100.0,32.5
 Al Safouh First,al-safouh-first,https://datadubai.ae/communities/sufouh-gardens/,786,ok,2377500.0,2445.9,41.8,318.1,93.0
-Saih Shuaib 1,saih-shuaib-1,https://datadubai.ae/areas/saih-shuaib-1/,763,ok,5223750.0,2357.33,,64.1,77.9
-Zaabeel Second,zaabeel-second,https://datadubai.ae/areas/zaabeel-second/,744,ok,3675000.0,3147.61,9.5,19.8,85.5
+Saih Shuaib 1,saih-shuaib-1,https://datadubai.ae/areas/saih-shuaib-1/,763,ok,5223750.0,2368.37,,64.1,77.9
+Zaabeel Second,zaabeel-second,https://datadubai.ae/areas/zaabeel-second/,744,ok,3675000.0,3148.21,9.5,19.8,85.5
 Palm Jabal Ali,palm-jabal-ali,https://datadubai.ae/communities/palm-jabal-ali/,744,ok,7728000.0,3512.47,,13.4,57.4
 Wadi Al Safa 7,wadi-al-safa-7,https://datadubai.ae/areas/wadi-al-safa-7/,733,ok,1750000.0,1327.36,5.6,-66.9,29.1
 Me'Aisem Second,meaisem-second,https://datadubai.ae/areas/meaisem-second/,659,ok,15831888.0,,,-38.2,0.0
@@ -54,7 +54,7 @@ Al Thanyah Third,al-thanyah-third,https://datadubai.ae/areas/al-thanyah-third/,5
 Ras Al Khor Industrial First,ras-al-khor-industrial-first,https://datadubai.ae/areas/ras-al-khor-industrial-first/,546,ok,2093105.0,2350.0,2.2,-34.7,98.9
 Al Kifaf,al-kifaf,https://datadubai.ae/communities/wasl-1/,454,ok,2813777.0,2222.51,3.4,-46.3,78.9
 Al Thanayah Fourth,al-thanayah-fourth,https://datadubai.ae/areas/al-thanayah-fourth/,449,ok,4999999.0,1664.9,6.5,-31.5,0.0
-Um Suqaim Third,um-suqaim-third,https://datadubai.ae/areas/um-suqaim-third/,438,ok,3452000.0,2759.69,-0.9,21.3,60.5
+Um Suqaim Third,um-suqaim-third,https://datadubai.ae/areas/um-suqaim-third/,438,ok,3452000.0,2759.87,-0.9,21.3,60.5
 Al Thanyah First,al-thanyah-first,https://datadubai.ae/communities/barsha-heights/,327,ok,1627839.0,1500.0,-8.4,-36.8,4.3
 Jumeirah First,jumeirah-first,https://datadubai.ae/areas/jumeirah-first/,280,ok,3875000.0,2884.41,-1.3,-27.1,33.9
 Wadi Al Safa 6,wadi-al-safa-6,https://datadubai.ae/communities/arabian-ranches-1/,265,ok,7000000.0,1447.48,3.0,-23.2,0.0
@@ -77,7 +77,7 @@ Muhaisanah First,muhaisanah-first,https://datadubai.ae/areas/muhaisanah-first/,5
 Abu Hail,abu-hail,https://datadubai.ae/areas/abu-hail/,57,ok,1900000.0,,,5.6,0.0
 Jabal Ali Industrial First,jabal-ali-industrial-first,https://datadubai.ae/communities/jabal-ali-industrial-development/,56,ok,10000000.0,,,143.5,0.0
 Al Rashidiya,al-rashidiya,https://datadubai.ae/areas/al-rashidiya/,54,ok,1950000.0,,,-20.6,0.0
-Um Suqaim First,um-suqaim-first,https://datadubai.ae/areas/um-suqaim-first/,53,ok,116486610.0,,,20.5,0.0
+Um Suqaim First,um-suqaim-first,https://datadubai.ae/areas/um-suqaim-first/,53,ok,113281791.0,,,20.5,0.0
 Al Warsan Third,al-warsan-third,https://datadubai.ae/areas/al-warsan-third/,52,ok,1402000.0,,,-74.0,0.0
 Al Ttay,al-ttay,https://datadubai.ae/communities/al-khawaneej-labour-city/,44,ok,5431000.0,,,175.0,0.0
 Al Waheda,al-waheda,https://datadubai.ae/areas/al-waheda/,43,ok,1750000.0,,,-25.9,0.0
